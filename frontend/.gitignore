@@ -1,0 +1,18 @@
+# Frontend ignores
+node_modules/
+.env
+.env.*
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Vite / build
+dist/
+.cache/
+
+# Local env
+.vscode/
+
+# Logs
+*.log

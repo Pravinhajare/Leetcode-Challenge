@@ -1,0 +1,45 @@
+# Root ignores
+node_modules/
+.DS_Store
+.env
+.env.*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vscode/
+.idea/
+*.local
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime files
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Prisma
+prisma/migrations/
+prisma/dev.db
+
+# Vite build
+dist/
+
+# Generated
+**/node_modules/
+**/.turbo/
+**/.next/
+**/.expo/
+**/.expo-shared/
+**/.parcel-cache/
